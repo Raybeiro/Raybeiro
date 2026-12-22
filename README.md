@@ -7,8 +7,6 @@
  <p align="left"> 
  - Cursando formação Full Stack.
 </p>
-<p align="left"> 
- Iniciei essa jornada no campo de tecnologia motivada pela minha paixão por inovação.</p>
  
 ##
 <b>Ferramentas e linguagens:</h3>
